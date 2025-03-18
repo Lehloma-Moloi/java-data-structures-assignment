@@ -167,36 +167,3 @@ public class BST
             return node.right;
     }
 }
-
-
-
-    /*
-            root = null;
-    }
-
-    // Insert a new statement into the BST
-    public void insert(Data data) {
-        root = insertRec(root, data);
-    }
-
-    private Node insertRec(Node root, Data data) {
-        if (root == null) {
-            return new Node(data);
-        }
-
-        // Compare terms to decide the position in the BST
-        if (data.getTerm().compareTo(root.data.getTerm()) < 0) {
-            root.left = insertRec(root.left, data);
-        } else if (data.getTerm().compareTo(root.data.getTerm()) > 0) {
-            root.right = insertRec(root.right, data);
-        } else {
-            // If the term already exists, update the statement if the new score is higher
-            if (data.getConfidence() > root.data.getConfidence()) {
-                root.data.setStatement(data.getStatement());
-                root.data.setScore(data.getConfidence());
-            }
-        }
-
-        return root;
-    }
-     */
