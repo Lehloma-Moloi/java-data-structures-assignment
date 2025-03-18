@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="70bb328e-3826-4a8c-8fad-4a31f2a48552" name="Changes" comment="coded the data class to handle the statements">
       <change afterPath="$PROJECT_DIR$/Node.java" afterDir="false" />
