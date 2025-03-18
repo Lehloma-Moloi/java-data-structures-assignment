@@ -6,12 +6,7 @@ public class GenericsKbBSTApp
 {
     public static void main(String[] args)
     {
-            /* String[] terms = new String[100000];
-            String[] sentences = new String[100000];
-            double[] scores = new double[100000]; */
-
-
-        BST bst = new BST();
+       BST bst = new BST();
 
 
         String[] current_line;
@@ -96,31 +91,6 @@ public class GenericsKbBSTApp
                         ResultNode.data.setScore(score);
                         System.out.println("Statement for term \"" + term + "\" has been updated.");
                     }
-
-                       /* boolean found = false;
-
-                        int index = 0;
-                        for (int i = 0; i < size; i++)
-                        {
-                            if (term.equals(terms[i]))
-                            {
-                                found = true;
-                                index = i;
-                                break;
-                            }
-                        }
-
-                        if ((found) && (score > scores[index]))
-                        {
-                            terms[index] = term;
-                            sentences[index] = statement;
-                            scores[index] = score;
-                            System.out.println(" Statement for term "+ term +" has been updated.");
-                        }
-                        else
-                        {
-                            System.out.println("Statement not found or current confidence score is higher, Please try again");
-                        } */
                     System.out.println();
                     break;
 
@@ -142,33 +112,6 @@ public class GenericsKbBSTApp
                     {
                         System.out.println("Statement found: \"" + ResultNode.data.getStatement() + "\" (Confidence score: " + ResultNode.data.getConfidence() + ").");
                     }
-
-
-
-                       /* int index1 = 0;
-                        boolean found1 = false;
-                        System.out.print("Enter the term to search: ");
-                        String term1 = key.nextLine();
-                        System.out.println();
-                        for (int i = 0; i < size; i++)
-                        {
-                            if (term1.equals(terms[i]))
-                            {
-                                found1 = true;
-                                index1 = i;
-                                break;
-                            }
-                        }
-
-                        if (found1)
-                        {
-                            System.out.println("Statement found: " + sentences[index1] + ". (Confidence score: " + scores[index1] + ")");
-                            System.out.println();
-                        }
-                        else
-                        {
-                            System.out.println("Statement not found. Please try again");
-                        } */
                     System.out.println();
                     break;
 
@@ -199,30 +142,6 @@ public class GenericsKbBSTApp
                         System.out.println("Term \"" + term + "\" was found, but the statement \"" + statement + "\" was not found. Please try again.");
                     }
 
-                        /* int index2 = 0;
-                        boolean found2 = false;
-                        System.out.print("Enter the term: ");
-                        String term2 = key.nextLine();
-                        System.out.print("Enter the statement to search for: ");
-                        String sentence1 = key.nextLine();
-                        System.out.println();
-                        for (int i = 0; i < size; i++)
-                        {
-                            if (term2.equals(terms[i]) && (sentence1.equals(sentences[i])))
-                            {
-                                found2 = true;
-                                index2 = i;
-                                break;
-                            }
-                        }
-                        if (found2)
-                        {
-                            System.out.println("The statement was found and has a confidence score of " + scores[index2]);
-                        }
-                        else
-                        {
-                            System.out.println("Statement not found. Please try again");
-                        } */
                     System.out.println();
                     break;
 
