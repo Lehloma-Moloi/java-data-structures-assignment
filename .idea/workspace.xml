@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70bb328e-3826-4a8c-8fad-4a31f2a48552" name="Changes" comment="coded the BST class" />
+    <list default="true" id="70bb328e-3826-4a8c-8fad-4a31f2a48552" name="Changes" comment="coded the BST implementation" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -67,7 +67,21 @@
       <option name="project" value="LOCAL" />
       <updated>1742318218706</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="coded the array implementation">
+      <created>1742320312823</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1742320312823</updated>
+    </task>
+    <task id="LOCAL-00005" summary="coded the BST implementation">
+      <created>1742320579525</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1742320579525</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -85,6 +99,8 @@
     <MESSAGE value="coded the data class to handle the statements" />
     <MESSAGE value="coded the Node class for the upcoming BST class" />
     <MESSAGE value="coded the BST class" />
-    <option name="LAST_COMMIT_MESSAGE" value="coded the BST class" />
+    <MESSAGE value="coded the array implementation" />
+    <MESSAGE value="coded the BST implementation" />
+    <option name="LAST_COMMIT_MESSAGE" value="coded the BST implementation" />
   </component>
 </project>
