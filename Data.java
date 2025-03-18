@@ -1,5 +1,3 @@
-public class Data
-{
     public class Data
     {
         private String term;
@@ -42,5 +40,3 @@ public class Data
             this.score=score;
         }
     }
-
-}
