@@ -1,6 +1,16 @@
+/**
+ * The GenericsKbArrayApp class provides a text-based interface for managing a knowledge base
+ * using a traditional array. It supports loading, adding, and searching statements.
+ */
+
 import java.io.*;
 import java.util.*;
 
+/**
+ * Constructs a new GenericsKbArrayApp.
+ * Loads the knowledge base from a file.
+ * Uses array to search and add/update terms.
+ */
 public class GenericsKbArrayApp
 {
     public static void main(String[] args)

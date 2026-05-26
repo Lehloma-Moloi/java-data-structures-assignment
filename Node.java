@@ -1,10 +1,21 @@
+/**
+ * The Node class represents a node in a Binary Search Tree (BST).
+ * Each node contains a Data object and references to its left and right children.
+ */
 public class Node
 {
     Data data;
     int height;
     Node left;
     Node right;
-    //Set the values for the left and right node and the height of the node
+
+    /**
+     * Constructs a new Node with the specified data and child nodes.
+     *
+     * @param data  the data to store in the node
+     * @param left  the left child node
+     * @param right the right child node
+     */
     public Node(Data data, Node left, Node right)
     {
         this.data=data;
@@ -25,12 +36,20 @@ public class Node
         this.right=null;
         height=0;
     }
-    //Returns the left node
+    /**
+     * Returns the left child node.
+     *
+     * @return the left child node
+     */
     public Node getLeft()
     {
         return this.left;
     }
-    //returns the right node.
+    /**
+     * Returns the right child node.
+     *
+     * @return the right child node
+     */
     public Node getRight()
     {
         return this.right;

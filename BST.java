@@ -1,11 +1,20 @@
+/**
+ * The BST class represents a Binary Search Tree data structure.
+ * It supports insertion, search, and traversal operations.
+ */
 public class BST
 {
     Node root;
+
+    /**
+     * Constructs an empty BST.
+     */
 
     public BST()
     {
         root = null;
     }
+
     //returns height of the tree
     public int getHeight ()
     {
@@ -80,6 +89,11 @@ public class BST
         }
     }
 
+    /**
+     * Inserts a new node into the BST.
+     *
+     * @param d the data to insert
+     */
     public void insert (Data d)
     {
         if (root == null)
@@ -87,6 +101,12 @@ public class BST
         else
             insert (d, root);
     }
+
+    /**
+     * Inserts a new node into the BST.
+     *
+     * @param d the data to insert
+     */
     public void insert ( Data d, Node node )
     {
         if (d.getTerm().compareTo(node.data.getTerm()) <= 0)
@@ -105,6 +125,12 @@ public class BST
         }
     }
 
+    /**
+     * Searches for a node with the specified data.
+     *
+     * @param d the data to search for
+     * @return the node containing the data if found, otherwise null
+     */
     public Node find ( Data d )
     {
         if (root == null)
@@ -112,6 +138,13 @@ public class BST
         else
             return find (d, root);
     }
+
+    /**
+     * Searches for a node with the specified data.
+     *
+     * @param d the data to search for
+     * @return the node containing the data if found, otherwise null
+     */
     public Node find ( Data d, Node node )
     {
         if (d.getTerm().compareTo(node.data.getTerm()) == 0)
@@ -122,30 +155,9 @@ public class BST
             return (node.right == null) ? null : find (d, node.right);
     }
 
-    public void delete ( Data d )
-    {
-        root = delete (d, root);
-    }
-    public Node delete ( Data d, Node node )
-    {
-        if (node == null) return null;
-        if (d.getTerm().compareTo (node.data.getTerm()) < 0)
-            node.left = delete (d, node.left);
-        else if (d.getTerm().compareTo (node.data.getTerm()) > 0)
-            node.right = delete (d, node.right);
-        else if (node.left != null && node.right != null )
-        {
-            node.data = findMin (node.right).data;
-            node.right = removeMin (node.right);
-        }
-        else
-        if (node.left != null)
-            node = node.left;
-        else
-            node = node.right;
-        return node;
-    }
-
+    /**
+     * find the minumum node. this is a helper method
+     */
     public Node findMin ( Node node )
     {
         if (node != null)
@@ -154,6 +166,10 @@ public class BST
         return node;
     }
 
+
+    /**
+     * remove the minumum node. this is a helper method
+     */
     public Node removeMin ( Node node )
     {
         if (node == null)

@@ -1,9 +1,18 @@
+/**
+ * The GenericsKbBSTApp class provides a text-based interface for managing a knowledge base
+ * using a Binary Search Tree (BST). It supports loading, adding, and searching statements.
+ */
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
 public class GenericsKbBSTApp
 {
+    /**
+     * Constructs a new GenericsKbBSTApp.
+     * Loads the knowledge base from a file.
+     * Uses BST to search and add/update terms.
+     */
     public static void main(String[] args)
     {
        BST bst = new BST();
@@ -42,13 +51,6 @@ public class GenericsKbBSTApp
                     while (base.hasNextLine())
                     {
                         current_line = base.nextLine().split("\t");
-
-                        /*    terms[size] = current_line[0];
-                            sentences[size] = current_line[1];
-                            scores[size] = Double.parseDouble(current_line[2]);*/
-
-
-
                         Data data = new Data(current_line[0], current_line[1], Double.parseDouble(current_line[2]));
                         bst.insert(data);
                     }
